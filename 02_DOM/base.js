@@ -2,8 +2,16 @@ document.write("<p>Hello world!!!</p>");
 
 const tableBody = document.getElementById("table-body");
 const btnCreate = document.getElementById('create-btn');
+const btnClear = document.getElementById('clear-btn');
 
-const products = []
+tableBody.innerHTML = "";
+
+var products = [];
+
+btnClear.onclick = ()=>{
+    tableBody.innerHTML = "";
+    products = [];
+};
 
 function getProductFromForm() {
     const modelInput = document.getElementById('modelInput');
@@ -35,13 +43,13 @@ btnCreate.onclick = () => {
                 </tr>`
 
 }
-void AddNewProduct(product)
-{
- tableBody.innerHTML += `
-                    <tr class="table-danger">
-                    <th scope="row">${product.id}</th>
-                    <td>${product.model}</td>
-                    <td>${product.description}</td>
-                    <td>${product.price}</td>
-                </tr>`
-}
+// void AddNewProduct(product)
+// {
+//  tableBody.innerHTML += `
+//                     <tr class="table-danger">
+//                     <th scope="row">${product.id}</th>
+//                     <td>${product.model}</td>
+//                     <td>${product.description}</td>
+//                     <td>${product.price}</td>
+//                 </tr>`
+// }
