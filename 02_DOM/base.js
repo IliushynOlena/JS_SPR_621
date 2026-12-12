@@ -3,6 +3,38 @@ document.write("<p>Hello world!!!</p>");
 const tableBody = document.getElementById("table-body");
 const btnCreate = document.getElementById('create-btn');
 const btnClear = document.getElementById('clear-btn');
+const clickBtn = document.getElementById('click-btn');
+const nav = document.getElementById('nav');
+
+
+clickBtn.onclick = ()=>{
+    console.log("Click me isclicked....");
+    //clickBtn.innerHTML += "+";
+    
+    if (clickBtn.innerHTML == "Dark Theme")
+    {
+        clickBtn.innerHTML = "Light Theme";
+        //delete old class
+       
+        //add new class
+         nav.classList.remove('navbar-dark');
+        nav.classList.remove('bg-dark');
+        
+         nav.classList.add('navbar-light');
+        nav.classList.add('bg-primary');
+
+       
+
+    }
+    else{
+        clickBtn.innerHTML = "Dark Theme";
+        nav.classList.remove('navbar-light');
+        nav.classList.remove('bg-primary');
+
+        nav.classList.add('navbar-dark');
+        nav.classList.add('bg-dark');
+    }
+}
 
 tableBody.innerHTML = "";
 
